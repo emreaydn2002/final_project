@@ -39,7 +39,7 @@ Supported resource names are `customer`, `bill` and `payment`. Routes are relati
 ## Local development
 
 1. Install JDK 11 and Maven, then clone the repository.
-2. Review the datasource settings and Liquibase configuration. Configure both to use your own local database and credentials.
+2. Review the datasource and Liquibase settings for your local PostgreSQL instance. Set the `DB_PASSWORD` environment variable before starting Maven or the application. Spring Boot and the Liquibase Maven plugin both read this variable.
 3. Build and run with Maven.
 
 ```bash
